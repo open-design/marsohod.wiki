@@ -18,3 +18,13 @@
   - [Использование встроенного в Altera MAX10 АЦП](http://marsohod.org/index.php/plata-marsokhod3/proekty-dlya-platy-marsokhod3/310-max10-adc)
     - [max10_adc.git](https://github.com/open-design-org/max10_adc)
     - [max10_adc.zip](http://marsohod.org/index.php/downloads/doc_download/172-proekt-ispolzuyushchij-atsp-max10)
+
+
+### [ZX Spectrum для Марсохода3 на основе проекта MVV](http://marsohod.org/forum-33/proekty-polzovatelej/4009-zx-spectrum-dlya-marsokhoda3-na-osnove-proekta-mvv) ###
+
+Проект ZX Spectrum 128 на основе проекта [u16_z128](https://github.com/mvvproject/ReVerSE-U16/tree/master/u16_zx128k).
+
+Рабочие материалы:
+
+  - [msh3_zx128k_20150922.zip](https://cloud.mail.ru/public/9Z5F/oFgWG4V8T)
+  - [msh3_zx128k_sdr_20150923.zip](https://cloud.mail.ru/public/CHrB/B1VG5jzVB)
